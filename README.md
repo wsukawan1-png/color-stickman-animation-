@@ -1,1 +1,1 @@
-# color-stickman-animation-
+# color-stickman-animation
